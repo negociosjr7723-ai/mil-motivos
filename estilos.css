@@ -62,3 +62,21 @@ fieldset{border:0;margin-top:12px}legend{font:700 1rem var(--r);color:var(--pl);
 .nos2,.bl,.mp{grid-template-columns:1fr}.bl.rv .bi{order:0}.mx{grid-template-columns:1fr;max-height:90vh;align-self:end;width:100%;border-radius:30px 30px 0 0;border-bottom:0}.md{place-items:end center}.mx .mp{min-height:230px}section{padding:60px 0}.fab{width:54px;height:54px}.bar{width:calc(100% - 90px);left:12px;transform:none}}
 @media(max-width:560px){.gr{grid-template-columns:1fr 1fr;gap:20px 12px}.pb h3{font-size:.95rem}.pb b{font-size:1.15rem}.cc{width:86px}.cc span{width:72px;height:72px;font-size:1.8rem}.cats{gap:12px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+
+/* Banner de fondo completo (datos.js: fondo:true) */
+.hero.fx{position:relative;min-height:min(100svh,780px);display:grid;align-items:center;padding:100px 0 130px;color:#fff;background:#3a1450}
+.hero.fx .hs{grid-template-columns:1fr}.hero.fx .hx{position:relative;z-index:2}
+.hero.fx .hv{position:absolute;inset:0;width:auto;margin:0;z-index:0}.hero.fx .hv:before{display:none}
+.hero.fx .fr{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;border:0;box-shadow:none;background:#3a1450}
+.hero.fx .fr:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,#3a1450e6,#3a145099 55%,#3a145033)}
+.hero.fx .sello{display:none}.hero.fx .gf{left:auto;right:6%;bottom:26px}
+.hero.fx .hh{color:#fff}.hero.fx .hh em{color:var(--gd)}.hero.fx .ht{color:#f3e0ee}.hero.fx .kk{color:var(--gd)}.hero.fx .kk:before{background:var(--gd)}
+.hero.fx .btn.y{background:transparent;color:#fff;border-color:#fff;box-shadow:none}.hero.fx .btn.y:hover{background:#ffffff26}
+@media(max-width:900px){.hero.fx{padding:70px 0 110px}.hero.fx .gf{display:none}}
+
+/* Logo grande y adaptable al celular */
+.lg img{height:clamp(62px,6.4vw,92px);width:auto;max-width:60vw;object-fit:contain}
+.hlogo{display:inline-block;background:#fff;border-radius:22px;padding:10px 22px;box-shadow:0 10px 26px #3a145033;margin-bottom:22px}
+.hlogo img{display:block;height:clamp(76px,11vw,124px);width:auto;max-width:100%;object-fit:contain}
+.ft img{height:clamp(72px,9vw,104px);width:auto;max-width:80%;object-fit:contain}
+@media(max-width:900px){.lg img{height:64px;max-width:52vw}.hlogo img{height:80px}}
